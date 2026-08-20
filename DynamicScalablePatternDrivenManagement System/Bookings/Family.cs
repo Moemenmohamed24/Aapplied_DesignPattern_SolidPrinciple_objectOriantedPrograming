@@ -6,10 +6,11 @@
 
 public class Family : PersonalData, Booking
 {
-    public void AssigenType()
+    public string AssigenType()
     {
-        Type = "Family";        
-        Console.WriteLine($"Type is : {Type}   Numberofseats : {Numberofseats}");
+        Type = "Family";
+        return $"Type is : {Type}   Numberofseats : {Numberofseats}";
+
     }
 
 }

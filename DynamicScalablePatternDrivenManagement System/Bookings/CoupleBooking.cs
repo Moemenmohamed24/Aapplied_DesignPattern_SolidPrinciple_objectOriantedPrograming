@@ -4,9 +4,6 @@
 // ========================================== 
 
 
-
-
-
 public class CoupleBooking : FullBooking
 {
     protected override Booking creatBooking(string type)

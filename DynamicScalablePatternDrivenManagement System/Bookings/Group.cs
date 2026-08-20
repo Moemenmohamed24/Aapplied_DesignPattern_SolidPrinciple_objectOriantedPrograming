@@ -4,10 +4,11 @@
 public class Group : PersonalData, Booking
 {
 
-    public void AssigenType()
+    public string AssigenType()
     {
         Type = "Group";
         Numberofseats = 4;
-        Console.WriteLine($"Type is : {Type}   Numberofseats : {Numberofseats}");
+        return $"Type is : {Type}   Numberofseats : {Numberofseats}";
+
     }
 } 
